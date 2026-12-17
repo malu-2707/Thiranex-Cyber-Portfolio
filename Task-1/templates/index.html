@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Password Strength Analyzer</h1>
+        <p class="subtitle">Check your password security instantly.</p>
+
+        <section class="analyzer">
+            <label for="password">Enter Password</label>
+
+            <div class="password-box">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="off"
+                >
+                <button type="button" id="togglePassword">Show</button>
+            </div>
+
+            <button type="button" id="analyzeButton" class="primary-btn">
+                Analyze Password
+            </button>
+
+            <div id="result" class="result" aria-live="polite">
+                <h2 id="strength">Waiting for analysis</h2>
+                <p id="score"></p>
+            </div>
+
+            <div class="checks">
+                <h3>Password Requirements</h3>
+                <ul id="checksList"></ul>
+            </div>
+
+            <div class="suggestions">
+                <h3>Suggestions</h3>
+                <ul id="suggestionsList"></ul>
+            </div>
+
+            <button type="button" id="generateButton" class="secondary-btn">
+                Generate Secure Password
+            </button>
+
+            <p class="privacy">
+                Your password is analyzed locally by this application
+                and is not stored.
+            </p>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
