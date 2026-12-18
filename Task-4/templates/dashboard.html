@@ -1,0 +1,38 @@
+
+{% extends "base.html" %}
+{% block title %}Dashboard | SecureVault{% endblock %}
+
+{% block content %}
+<section class="dashboard-card">
+    <div class="dashboard-header">
+        <div class="brand-name">SECURE<span>VAULT</span></div>
+        <span class="status-badge">● ACCOUNT ACTIVE</span>
+    </div>
+
+    <div class="welcome-icon">✓</div>
+    <p class="eyebrow">AUTHENTICATION SUCCESSFUL</p>
+    <h1>Welcome, {{ username }}!</h1>
+    <p class="subtitle">You have successfully accessed your secure dashboard.</p>
+
+    <div class="security-panel">
+        <h3>Account Security</h3>
+        <div class="security-row">
+            <span>Password Protection</span>
+            <strong>Active</strong>
+        </div>
+        <div class="security-row">
+            <span>Session Management</span>
+            <strong>Active</strong>
+        </div>
+        <div class="security-row">
+            <span>Authentication</span>
+            <strong>Verified</strong>
+        </div>
+    </div>
+
+    <form method="POST" action="{{ url_for('logout') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button type="submit" class="logout-btn">Sign Out →</button>
+    </form>
+</section>
+{% endblock %}

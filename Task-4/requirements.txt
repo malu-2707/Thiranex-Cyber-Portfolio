@@ -1,0 +1,6 @@
+Flask
+Flask-Bcrypt
+Flask-WTF
+Flask-Limiter
+python-dotenv
+email-validator
