@@ -1,0 +1,18 @@
+THIRANEX VULNERABILITY SCANNER REPORT
+=============================================
+Target: scanme.nmap.org
+Resolved IP: 45.33.32.156
+Date: 2026-12-17 19:43:03.144796
+
+OPEN PORTS AND SERVICES
+------------------------------
+No open ports detected in the scanned range.
+
+WEB SECURITY CHECKS
+------------------------------
+
+ASSESSMENT
+------------------------------
+No review findings were identified.
+
+NOTE: Automated scan results require manual validation. An open port or missing header does not by itself confirm an exploitable vulnerability.

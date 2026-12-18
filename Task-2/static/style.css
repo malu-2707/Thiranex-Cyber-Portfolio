@@ -1,0 +1,395 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #080b1a;
+    color: #f1f5ff;
+    min-height: 100vh;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #10152b;
+    border-bottom: 1px solid #292c55;
+    box-shadow: 0 4px 25px #0005;
+}
+
+.brand {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span,
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.nav-label {
+    color: #a5a8d8;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.container {
+    width: 84%;
+    max-width: 1150px;
+    margin: 55px auto;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tag {
+    display: inline-block;
+    color: #00e5ff;
+    border: 1px solid #4640a8;
+    background: #191b43;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 18px #5145ff30;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #a6afd0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.scan-card,
+.result-card,
+.info-card {
+    background: linear-gradient(145deg, #171d3a, #11172e);
+    border: 1px solid #343b70;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px #0003;
+}
+
+.scan-card {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+
+.scan-card h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.scan-card > p {
+    color: #a6afd0;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #d4d9f5;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    background: #0b1025;
+    color: white;
+    border: 1px solid #454c82;
+    border-radius: 7px;
+    padding: 15px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 12px #00e5ff35;
+}
+
+button {
+    background: linear-gradient(110deg, #6655ff, #00c9e8);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 0 23px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 22px #00d9ff55;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+    transform: none;
+}
+
+.notice {
+    color: #9da8cc;
+    font-size: 12px;
+    margin-top: 17px;
+}
+
+.error-box {
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 20px;
+    border: 1px solid #b84c77;
+    background: #35172e;
+    border-radius: 9px;
+    color: #ffb7d0;
+}
+
+.error-box p {
+    margin-top: 8px;
+}
+
+.results-section {
+    margin-top: 50px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.section-heading h2 {
+    font-size: 24px;
+}
+
+.status {
+    color: #57f5c2;
+    background: #103b38;
+    border: 1px solid #168c7c;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.info-card {
+    padding: 20px;
+    min-width: 0;
+    transition: 0.25s;
+}
+
+.info-card:hover {
+    border-color: #00d9ff;
+    transform: translateY(-3px);
+}
+
+.info-card span {
+    display: block;
+    color: #a6afd0;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.info-card strong {
+    display: block;
+    font-size: 18px;
+    color: #ffffff;
+    overflow-wrap: anywhere;
+}
+
+.result-card {
+    padding: 25px;
+    margin-bottom: 18px;
+}
+
+.result-card h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: #d8dcff;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    font-size: 13px;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #343b60;
+}
+
+th {
+    color: #00e5ff;
+    font-weight: 600;
+    background: #1d2447;
+}
+
+td {
+    color: #cbd3ed;
+}
+
+.empty {
+    color: #a6afd0;
+    font-size: 14px;
+}
+
+.web-result {
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #0d142c;
+    border: 1px solid #292f55;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.web-result p {
+    margin-top: 9px;
+    font-size: 13px;
+    color: #b5bfdc;
+}
+
+.web-result ul {
+    margin: 12px 0 0 20px;
+    color: #ffbf78;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.warning {
+    color: #ffbf78 !important;
+}
+
+.success {
+    color: #57f5c2 !important;
+}
+
+.finding {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #343b60;
+}
+
+.finding:last-child {
+    border-bottom: none;
+}
+
+.severity {
+    align-self: flex-start;
+    background: #44331c;
+    color: #ffc66e;
+    border: 1px solid #8d642d;
+    border-radius: 5px;
+    padding: 5px 9px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.finding strong {
+    font-size: 14px;
+    color: #e4e8ff;
+}
+
+.finding p {
+    margin-top: 7px;
+    color: #a6afd0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.disclaimer {
+    color: #929dbd;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+footer {
+    border-top: 1px solid #292c55;
+    text-align: center;
+    padding: 25px;
+    color: #929dbd;
+    font-size: 12px;
+    background: #10152b;
+}
+
+@media (max-width: 800px) {
+    .container {
+        width: 92%;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-label {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    button {
+        padding: 14px;
+    }
+
+    .scan-card {
+        padding: 22px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
