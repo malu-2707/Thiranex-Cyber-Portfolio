@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scan_report>
+  <target>scanme.nmap.org</target>
+  <resolved_ip>45.33.32.156</resolved_ip>
+  <scan_date>2026-12-17T19:43:03.145408</scan_date>
+  <open_ports />
+  <web_checks />
+  <findings />
+</scan_report>

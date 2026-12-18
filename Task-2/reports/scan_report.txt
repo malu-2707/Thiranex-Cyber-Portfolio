@@ -1,0 +1,23 @@
+THIRANEX VULNERABILITY SCANNER REPORT
+=============================================
+Target: 45.33.32.156
+Scan Date: 2026-12-17 19:34:53.658415
+Scan Type: TCP, HTTP Headers, HTTPS
+
+1. OPEN PORTS
+-----------------------------------
+No open ports detected.
+
+2. HTTP SECURITY HEADERS
+-----------------------------------
+HTTP service unavailable: <urlopen error timed out>
+
+3. HTTPS / SSL CHECK
+-----------------------------------
+HTTPS check unavailable or failed: timed out
+
+4. ASSESSMENT NOTES
+-----------------------------------
+Open ports and missing headers require manual review.
+This scanner does not confirm exploitable vulnerabilities.
+Only authorized targets should be scanned.
